@@ -2,7 +2,7 @@
 
 ## Games
 
-### Duggan
+### ${\color{orange}Duggan}$
 * [2:22 am](https://umbrella-isle.itch.io/222am)
 * [Voices of the Void](https://mrdrnose.itch.io/votv)
 * Disco Elysium
@@ -14,7 +14,7 @@
 ### Playlist
 * [𝚂𝙰𝙻𝚃𝚄𝚂](https://open.spotify.com/playlist/3xN3qBnFDjD9DpQ4xZzskk?si=1f9f4df3d2a94fb1)
 
-### Duggan
+### ${\color{orange}Duggan}$
 * **The Disintegration Loops** - William Basinski
 * **Everywhere at the End of Time** - The Caretaker
 * [**25,000 Kittens**](https://www.youtube.com/watch?v=Z_Dh949lZyk&t=1s) - 25,000 Kittens
@@ -27,7 +27,7 @@
 
 ## Movies/Shows/etc.
 
-### Duggan
+### ${\color{orange}Duggan}$
 * [Petscop](https://www.youtube.com/@Petscop/videos)
 * [Emesis Blue](https://www.youtube.com/watch?v=V0ODG8bFme0)
 * Rabbits (David Lynch)
@@ -35,6 +35,6 @@
 
 ## Literature
 
-### Duggan
+### ${\color{orange}Duggan}$
 * Computing: A Concise History - Paul E. Ceruzzi
 * Analog - Robert Hassan
