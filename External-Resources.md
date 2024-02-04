@@ -1,0 +1,1 @@
+This area is primarily for gathering and saving resources related to development, mainly for programming, music and graphics creation, as well as inspirations for the project
