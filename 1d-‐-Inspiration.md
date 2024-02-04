@@ -1,0 +1,40 @@
+# Inspiration (and general research) Resources
+
+## Games
+
+### Duggan
+* [2:22 am](https://umbrella-isle.itch.io/222am)
+* [Voices of the Void](https://mrdrnose.itch.io/votv)
+* Disco Elysium
+* Outer Wilds
+
+
+## Music
+
+### Playlist
+* [𝚂𝙰𝙻𝚃𝚄𝚂](https://open.spotify.com/playlist/3xN3qBnFDjD9DpQ4xZzskk?si=1f9f4df3d2a94fb1)
+
+### Duggan
+* **The Disintegration Loops** - William Basinski
+* **Everywhere at the End of Time** - The Caretaker
+* [**25,000 Kittens**](https://www.youtube.com/watch?v=Z_Dh949lZyk&t=1s) - 25,000 Kittens
+* [“5-Hour Energy, Poland, 2017”](https://open.spotify.com/track/4pg8UmjCETEebyjEFWtuTO?si=13d41ebd50cd4372) - Emperor X
+* [“A Dream of Home”](https://open.spotify.com/track/3SpceoKWNcfMZGBUd4XV5Z?si=d31463a053184b7c) - Andrew Prahlow
+* [“The Experiment”](https://open.spotify.com/track/5vpOpbvNmrLjitXUzmd2I2?si=9e0995928cd944ed) - Cristobal Tapia De Veer
+* Daniel Johnston
+* [**Selected Ambient Works Volume II**](https://open.spotify.com/album/2SZZihZiCsFo87NKxDfxlH?si=toBWwAr3QcGf905QYUAE8A) - Aphex Twin
+
+
+## Movies/Shows/etc.
+
+### Duggan
+* [Petscop](https://www.youtube.com/@Petscop/videos)
+* [Emesis Blue](https://www.youtube.com/watch?v=V0ODG8bFme0)
+* Rabbits (David Lynch)
+
+
+## Literature
+
+### Duggan
+* Computing: A Concise History - Paul E. Ceruzzi
+* Analog - Robert Hassan
