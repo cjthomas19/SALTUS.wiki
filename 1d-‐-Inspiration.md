@@ -18,6 +18,7 @@
 * [𝚂𝙰𝙻𝚃𝚄𝚂](https://open.spotify.com/playlist/3xN3qBnFDjD9DpQ4xZzskk?si=1f9f4df3d2a94fb1)
 
 ### ${\color{orange}Duggan}$
+_for sound/style_
 * **The Disintegration Loops** - William Basinski
 * **Everywhere at the End of Time** - The Caretaker
 * [**25,000 Kittens**](https://www.youtube.com/watch?v=Z_Dh949lZyk&t=1s) - 25,000 Kittens
@@ -29,6 +30,10 @@
 * [**Sorgsendömet fobos**](https://open.spotify.com/album/4d7sAomUGItKkP6Fhre1OS?si=d4JgVz9bSDKSIA0QYCaSXQ) - Tusen år under jord
 * [**In A Lonely Place**](https://tapelooporchestra.bandcamp.com/album/in-a-lonely-place) - Tape Loop Orchestra
 * [**Radio Amor**](https://open.spotify.com/album/5yHH2l3d2d2K5tNQGorEdR?si=cRQ67nTvQtil4h-UQe4dcg) - Tim Hecker
+_for themes/story_
+* ["Enjoy the Silence"](https://open.spotify.com/track/4wGSg2Qqpt2sGCWuAZj6EN?si=fa5713ec59dd4224) - Depeche Mode
+* ["Bizarre Love Triangle"](https://open.spotify.com/track/2hAch35sdBIIohme90PY26?si=e5f2ac72ff954549) - New Order
+* ["Once in a Lifetime"](https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k?si=8987c0b94d804282) - Talking Heads
 
 
 ## Movies/Shows/etc.
