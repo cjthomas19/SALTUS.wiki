@@ -35,6 +35,7 @@ _for themes/story_
 * ["Enjoy the Silence"](https://open.spotify.com/track/4wGSg2Qqpt2sGCWuAZj6EN?si=fa5713ec59dd4224) - Depeche Mode
 * ["Bizarre Love Triangle"](https://open.spotify.com/track/2hAch35sdBIIohme90PY26?si=e5f2ac72ff954549) - New Order
 * ["Once in a Lifetime"](https://open.spotify.com/track/38Ngied9rBORlAbLYNCl4k?si=8987c0b94d804282) - Talking Heads
+* ["Video Killed The Radio Star"](https://open.spotify.com/track/6t1FIJlZWTQfIZhsGjaulM?si=b924ed0140e44f07) - The Buggles
 
 
 ## Movies/Shows/etc.
