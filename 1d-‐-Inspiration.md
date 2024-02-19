@@ -49,6 +49,7 @@ _for themes/story_
 ## Literature
 
 ### ${\color{orange}Duggan}$
-* Computing: A Concise History - Paul E. Ceruzzi
-* Analog - Robert Hassan
-* Sacred and Terrible Air - Robert Kurvitz _(Disco Elysium Universe)_
+* **Computing: A Concise History** - Paul E. Ceruzzi
+* **Analog** - Robert Hassan
+* **Sacred and Terrible Air** - Robert Kurvitz _(Disco Elysium Universe)_
+* **House of Leaves** - Mark Z. Danielewski
