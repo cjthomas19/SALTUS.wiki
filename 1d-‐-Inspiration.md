@@ -30,6 +30,7 @@ _for sound/style_
 * [**Sorgsendömet fobos**](https://open.spotify.com/album/4d7sAomUGItKkP6Fhre1OS?si=d4JgVz9bSDKSIA0QYCaSXQ) - Tusen år under jord
 * [**In A Lonely Place**](https://tapelooporchestra.bandcamp.com/album/in-a-lonely-place) - Tape Loop Orchestra
 * [**Radio Amor**](https://open.spotify.com/album/5yHH2l3d2d2K5tNQGorEdR?si=cRQ67nTvQtil4h-UQe4dcg) - Tim Hecker
+
 _for themes/story_
 * ["Enjoy the Silence"](https://open.spotify.com/track/4wGSg2Qqpt2sGCWuAZj6EN?si=fa5713ec59dd4224) - Depeche Mode
 * ["Bizarre Love Triangle"](https://open.spotify.com/track/2hAch35sdBIIohme90PY26?si=e5f2ac72ff954549) - New Order
