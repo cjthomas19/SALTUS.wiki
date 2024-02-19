@@ -7,6 +7,9 @@
 * [Voices of the Void](https://mrdrnose.itch.io/votv)
 * Disco Elysium
 * Outer Wilds
+* Kentucky Route Zero
+* Silent Hill (probably)
+* PT (most definitely) 
 
 
 ## Music
@@ -23,6 +26,9 @@
 * [“The Experiment”](https://open.spotify.com/track/5vpOpbvNmrLjitXUzmd2I2?si=9e0995928cd944ed) - Cristobal Tapia De Veer
 * Daniel Johnston
 * [**Selected Ambient Works Volume II**](https://open.spotify.com/album/2SZZihZiCsFo87NKxDfxlH?si=toBWwAr3QcGf905QYUAE8A) - Aphex Twin
+* [**Sorgsendömet fobos**](https://open.spotify.com/album/4d7sAomUGItKkP6Fhre1OS?si=d4JgVz9bSDKSIA0QYCaSXQ) - Tusen år under jord
+* [**In A Lonely Place**](https://tapelooporchestra.bandcamp.com/album/in-a-lonely-place) - Tape Loop Orchestra
+* [**Radio Amor**](https://open.spotify.com/album/5yHH2l3d2d2K5tNQGorEdR?si=cRQ67nTvQtil4h-UQe4dcg) - Tim Hecker
 
 
 ## Movies/Shows/etc.
@@ -38,3 +44,4 @@
 ### ${\color{orange}Duggan}$
 * Computing: A Concise History - Paul E. Ceruzzi
 * Analog - Robert Hassan
+* Sacred and Terrible Air - Robert Kurvitz _(Disco Elysium Universe)_
