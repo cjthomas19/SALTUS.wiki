@@ -28,4 +28,11 @@ Aside from that, there's no other path to the rest of the expected facility. Som
 
 The lobby looks like a fish tank tacked onto the factory's south-facing side. Windows compose each of the walls aside from its concrete retract, giving any passerby a clear look straight into the lobby and only the lobby.
 
-Through the matching glass doors, the Central Artery's corporate facade betrays its industrial interior: assorted seating featuring more care to design than comfort, large floral decoration
+Through the matching glass doors, the Central Artery's corporate facade betrays its industrial interior: assorted seating featuring more care to design than comfort, large floral decorations that look uncannily healthy, and a wide reception desk occupied by an underpaid receptionist if there were a receptionist to work it.
+
+It seems all but intentional that nothing in sight stands out, until looking upward to see exposed wiring not far above the headline. It would be better called exposed "wire" since further observation reveals that the wire runs all along the rooms perimeter, diving on parallel sides directly behind the reception desk to meet and complete a fool loop.
+
+Their path lines up like two adjacent buildings forming an alley, standing out against the gray wall with its only variation being a small box at the very bottom that the copper wire runs through. The wire only makes sharp 90 degree turns, assisted on its corners by fly wheels long overdue on oil to loosen.
+
+With no power, illuminated by the lack of any artificial light, the wire remains stagnant, sitting in its outline as lifeless as all around it. But when the Central Artery gets its juice, the motors holler and squeal, guiding the wire along the curves of the wheels.
+`- INCOMPLETE LOG -`
